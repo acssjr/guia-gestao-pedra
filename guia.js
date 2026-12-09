@@ -81,8 +81,13 @@ addEventListener('scroll', () => {
 }, { passive: true });
 addEventListener('load', activeSection);
 for (const link of links) {
-  link.addEventListener('click', () => {
+  link.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
     mark(link.hash);
-    document.querySelector(link.hash).focus({ preventScroll: true });
+    const section = document.querySelector(link.hash);
+    section.focus({ preventScroll: true });
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    section.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   });
 }

@@ -5,7 +5,7 @@
   --ease-guide: cubic-bezier(.22, 1, .36, 1);
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: auto; }
 .masthead { color: white; background: var(--pedra-dark); border-color: #ffffff26; }
 .masthead span, .masthead a { color: #fff; }
 .masthead a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -28,9 +28,9 @@ html { scroll-behavior: smooth; }
 .layout nav { padding-left: .6rem; }
 .layout nav a { min-height: 44px; display: flex; align-items: center; padding: .4rem .65rem; border-radius: .25rem; transition: color 150ms, background-color 180ms; }
 .layout nav a:hover, .layout nav a[aria-current="location"] { background: #edf3f6; color: var(--ink); text-decoration: none; }
-#conteudo { outline: none; }
+#conteudo:focus-visible { outline: 2px solid var(--gold); }
 main > section:first-child { border-top: 0; padding-top: 0; }
-section:focus { outline: none; }
+section:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
 h3 { color: var(--ink); margin: 1.5rem 0 .5rem; line-height: 1.2; }
 .frame { overflow: hidden; border: 1px solid var(--line); border-radius: .35rem; background: var(--panel); }
 .frame img { border: 0; border-radius: 0; transition: transform 400ms var(--ease-guide); }
