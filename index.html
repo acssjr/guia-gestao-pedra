@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-type="software" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -44,27 +44,40 @@ th{width:24%;font-weight:600;background:var(--panel);color:var(--ink)}
 @media(max-width:760px){.layout{display:block}.layout nav{position:static;margin-bottom:1.75rem}.masthead div{align-items:baseline}.masthead span{line-height:1.2}th,td{padding:.55rem}}
 @media print{.layout{display:block;padding:0}.masthead div{padding:.5rem 0}nav{display:none}figure,table{break-inside:avoid}}
 </style>
+<meta name="page-type" content="software">
+<meta name="site-kind" content="software">
+<meta name="theme-color" content="#002739">
+<meta property="og:title" content="Guia de gestão do acervo">
+<meta property="og:description" content="Procedimentos da Central Marketing Pedra para quem administra o acervo.">
+<meta name="description" content="Procedimentos de cadastro, publicação e gestão de arquivos da Central Marketing Pedra.">
+<link rel="stylesheet" href="guia.css">
+<script defer src="guia.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 <header class="masthead">
 <div><span>Central Marketing Pedra</span><a href="https://mktpedraconstrutora.vercel.app/administracao">Entrar na administração</a></div>
 </header>
+<header class="hero"><div class="hero-copy">
+<h1 data-enter>Guia de gestão do acervo</h1>
+<p data-enter>Cadastre usuários, libere materiais para corretores e acompanhe os arquivos da Central Marketing Pedra.</p>
+</div></header>
 <div class="layout">
 <nav aria-label="Nesta página">
 <strong>Nesta página</strong>
 <a href="#acessos">Criar e editar contas</a>
 <a href="#corretores">Cadastrar corretores</a>
+<a href="#onboarding">Primeiro acesso do corretor</a>
+<a href="#cadastros">Organizar o acervo</a>
 <a href="#materiais">Publicar materiais</a>
+<a href="#distribuicao">Coleções, downloads e links</a>
+<a href="#solicitacoes">Atender solicitações</a>
 <a href="#armazenamento">Medir armazenamento</a>
 <a href="#rotina">Resolver problemas</a>
 </nav>
-<main>
-<header class="intro">
-<h1>Guia de gestão do acervo</h1>
-<p>Cadastro de usuários e corretores, publicação de materiais e acompanhamento do armazenamento.</p>
-</header>
+<main id="conteudo" tabindex="-1">
 
-<section id="acessos">
+<section id="acessos" tabindex="-1">
 <h2>Criar e editar contas</h2>
 <p>Em <strong>Usuários e acessos → Pessoas → Criar usuário</strong>, informe o nome de exibição, o usuário e a senha. Em <strong>Perfil e ações</strong>, escolha o papel da pessoa e revise os empreendimentos disponíveis antes de salvar.</p>
 <div class="table"><table>
@@ -74,12 +87,13 @@ th{width:24%;font-weight:600;background:var(--panel);color:var(--ink)}
 <tr><th scope="row">Agência</th><td>Envia e edita os próprios materiais conforme o escopo atribuído. A publicação passa pela equipe responsável.</td></tr>
 <tr><th scope="row">Corretor</th><td>Consulta e baixa materiais liberados. Links personalizados podem conceder ações extras nos empreendimentos selecionados.</td></tr>
 </tbody></table></div>
-<figure><a href="img/criar-admin.png"><img src="img/criar-admin.png" width="1440" height="1000" alt="Formulário Criar usuário, com campos de nome, usuário, senha e perfil"></a><figcaption>Cadastro direto em ambiente de demonstração. Abra a imagem para ampliar.</figcaption></figure>
+<div class="gallery-grid"><figure><a class="frame" href="img/pessoas.webp" data-image data-title="Lista de pessoas e acessos" data-group="contas"><img src="img/pessoas.webp" alt="Lista de pessoas e acessos" loading="lazy" decoding="async"><span class="gallery-label"><span>Lista de pessoas e acessos</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/criar-admin.png" data-image data-title="Formulário com perfil Administrador" data-group="contas"><img src="img/criar-admin.png" alt="Formulário com perfil Administrador" loading="lazy" decoding="async"><span class="gallery-label"><span>Formulário com perfil Administrador</span><span aria-hidden="true">Ampliar</span></span></a></figure></div>
 <p>Para delegar a gestão, escolha <strong>Administrador</strong>, use uma conta por pessoa e entregue a senha por canal privado. Peça à pessoa que valide a entrada e a abertura de <strong>Usuários e acessos</strong> e <strong>Operação e registros</strong>.</p>
 <p>Para ajustar uma conta existente, procure a pessoa e abra <strong>Editar acessos</strong>. Revise perfil e empreendimentos. Para suspender uma conta, desmarque <strong>Acesso ativo</strong> e salve. A suspensão encerra as sessões da conta.</p>
 </section>
 
-<section id="corretores">
+<section id="corretores" tabindex="-1">
 <h2>Cadastrar corretores</h2>
 <ol>
 <li>Em <strong>Usuários e acessos → Links de cadastro</strong>, clique em <strong>Criar link personalizado</strong>.</li>
@@ -87,20 +101,57 @@ th{width:24%;font-weight:600;background:var(--panel);color:var(--ink)}
 <li>Para um corretor que só consulta e baixa, deixe desmarcadas as opções de criar e remover materiais. Gere o link e copie o endereço exibido.</li>
 <li>O corretor abre o link, cria usuário e senha de pelo menos oito caracteres, confere o acesso e informa o nome. Imobiliária é opcional. Depois ele entra na Central com o usuário e a senha que criou.</li>
 </ol>
-<figure><a href="img/link-corretores.png"><img src="img/link-corretores.png" width="1440" height="1000" alt="Formulário de link personalizado com Park Jardins selecionado"></a><figcaption>Exemplo de link personalizado para corretores do Park Jardins.</figcaption></figure>
+<div class="gallery-grid"><figure><a class="frame" href="img/link-configurar.webp" data-image data-title="Empreendimentos e permissões do link" data-group="convite"><img src="img/link-configurar.webp" alt="Empreendimentos e permissões do link" loading="lazy" decoding="async"><span class="gallery-label"><span>Empreendimentos e permissões do link</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/link-gerado.webp" data-image data-title="Endereço gerado para copiar" data-group="convite"><img src="img/link-gerado.webp" alt="Endereço gerado para copiar" loading="lazy" decoding="async"><span class="gallery-label"><span>Endereço gerado para copiar</span><span aria-hidden="true">Ampliar</span></span></a></figure></div>
 <p>O mesmo link pode cadastrar várias pessoas. Quem tiver o endereço ativo pode usá-lo, então envie ao grupo certo. Consulte a validade na lista de links. Desativar o link bloqueia novos cadastros e conclusões pendentes. Para retirar acesso de quem já concluiu, edite a conta em <strong>Pessoas</strong>.</p>
 <p class="callout">Além dos empreendimentos selecionados, a conta tem acesso às marcas institucionais liberadas para corretores.</p>
 </section>
 
-<section id="materiais">
+
+<section id="onboarding" tabindex="-1">
+<h2>Primeiro acesso do corretor</h2>
+<p>Abra o link em uma janela sem sessão ativa para ver o mesmo fluxo da pessoa convidada. Quem já tem conta entra com o usuário existente. Para liberar outro empreendimento a essa pessoa, edite o acesso dela em <strong>Usuários e acessos</strong>.</p>
+<ol>
+<li><strong>Crie seu acesso.</strong> Escolha um usuário e uma senha com pelo menos oito caracteres. Clique em <strong>Salvar acesso e continuar</strong>.</li>
+<li><strong>Confirme seu acesso.</strong> Confira os empreendimentos e tipos de arquivos listados. Clique em <strong>Confirmar acesso</strong>.</li>
+<li><strong>Informe seu nome.</strong> A imobiliária é opcional. Clique em <strong>Acessar materiais</strong> para terminar o cadastro.</li>
+<li><strong>Abra o acervo.</strong> Em <strong>Empreendimentos</strong>, selecione o projeto liberado. Em visitas seguintes, use <strong>Entrar</strong> com a conta que criou.</li>
+</ol>
+<div class="gallery-grid"><figure><a class="frame" href="img/onboarding-usuario.webp" data-image data-title="1. Criar usuário e senha" data-group="onboarding"><img src="img/onboarding-usuario.webp" alt="1. Criar usuário e senha" loading="lazy" decoding="async"><span class="gallery-label"><span>1. Criar usuário e senha</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/onboarding-acesso.webp" data-image data-title="2. Conferir o acesso" data-group="onboarding"><img src="img/onboarding-acesso.webp" alt="2. Conferir o acesso" loading="lazy" decoding="async"><span class="gallery-label"><span>2. Conferir o acesso</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/onboarding-perfil.webp" data-image data-title="3. Informar nome e imobiliária" data-group="onboarding"><img src="img/onboarding-perfil.webp" alt="3. Informar nome e imobiliária" loading="lazy" decoding="async"><span class="gallery-label"><span>3. Informar nome e imobiliária</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/onboarding-inicio.webp" data-image data-title="4. Abrir o acervo" data-group="onboarding"><img src="img/onboarding-inicio.webp" alt="4. Abrir o acervo" loading="lazy" decoding="async"><span class="gallery-label"><span>4. Abrir o acervo</span><span aria-hidden="true">Ampliar</span></span></a></figure></div>
+<p>Se a pessoa fechar a página depois de criar o usuário, ela pode entrar com a mesma conta e retomar o cadastro antes de receber acesso ao empreendimento.</p>
+</section>
+<section id="cadastros" tabindex="-1">
+<h2>Organizar o acervo</h2>
+<h3>Cadastrar um empreendimento</h3>
+<ol><li>Abra <strong>Organização do acervo → Empreendimentos</strong> e clique em <strong>Cadastrar empreendimento</strong>.</li><li>Informe o nome, a descrição e a localidade usada para agrupar os projetos. Selecione as marcas associadas e clique em <strong>Salvar cadastro</strong>.</li><li>Ao cadastrar materiais, associe-os a esse empreendimento. Libere o projeto nas contas ou nos links dos públicos que devem acessá-lo.</li></ol>
+<h3>Cadastrar uma marca e enviar logos</h3>
+<ol><li>Abra <strong>Logos e Marcas</strong> e acione a opção de adicionar uma marca.</li><li>Informe nome e descrição. Envie os arquivos de logo e nomeie cada variação pelo uso, cor ou formato.</li><li>Revise a opção de disponibilizar os arquivos após o envio e clique em <strong>Salvar marca e arquivos</strong>.</li></ol>
+<h3>Criar uma campanha</h3>
+<ol><li>Em <strong>Campanhas</strong>, clique em <strong>Cadastrar campanha</strong>.</li><li>Dê nome à ação, associe marcas e empreendimentos e selecione as peças que já existem na biblioteca.</li><li>Salve. Abra a campanha para conferir a seleção ou enviar novas peças.</li></ol>
+<div class="gallery-grid"><figure><a class="frame" href="img/empreendimento.webp" data-image data-title="Cadastro de empreendimento" data-group="organizacao"><img src="img/empreendimento.webp" alt="Cadastro de empreendimento" loading="lazy" decoding="async"><span class="gallery-label"><span>Cadastro de empreendimento</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/marca.webp" data-image data-title="Cadastro de marca e logos" data-group="organizacao"><img src="img/marca.webp" alt="Cadastro de marca e logos" loading="lazy" decoding="async"><span class="gallery-label"><span>Cadastro de marca e logos</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/campanha.webp" data-image data-title="Cadastro de campanha" data-group="organizacao"><img src="img/campanha.webp" alt="Cadastro de campanha" loading="lazy" decoding="async"><span class="gallery-label"><span>Cadastro de campanha</span><span aria-hidden="true">Ampliar</span></span></a></figure></div>
+<h3>Classificações e busca</h3>
+<p>Em <strong>Organização do acervo</strong>, use a aba da classificação que deseja cadastrar, como categorias, tags ou ambientes. Clique em <strong>Cadastrar</strong>, preencha o formulário e salve. Para sinônimos, indique os termos de busca e o termo principal. Se houver duplicatas, escolha o registro que será substituído e o que ficará antes de unificar.</p>
+<p>Cadastre uma <strong>Organização</strong> quando precisar vincular contas a uma empresa. Depois, atribua a organização em <strong>Usuários e acessos</strong> e revise as organizações autorizadas nos materiais.</p>
+<div class="gallery-grid"><figure><a class="frame" href="img/cadastro-0.webp" data-image data-title="Categoria" data-group="classificacoes"><img src="img/cadastro-0.webp" alt="Formulário de cadastro de categoria" loading="lazy"><span class="gallery-label"><span>Categoria</span><span>Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/cadastro-1.webp" data-image data-title="Organização" data-group="classificacoes"><img src="img/cadastro-1.webp" alt="Formulário de cadastro de organização" loading="lazy"><span class="gallery-label"><span>Organização</span><span>Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/cadastro-2.webp" data-image data-title="Palavra-chave" data-group="classificacoes"><img src="img/cadastro-2.webp" alt="Formulário de cadastro de palavra-chave" loading="lazy"><span class="gallery-label"><span>Palavra-chave</span><span>Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/cadastro-3.webp" data-image data-title="Ambiente" data-group="classificacoes"><img src="img/cadastro-3.webp" alt="Formulário de cadastro de ambiente" loading="lazy"><span class="gallery-label"><span>Ambiente</span><span>Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/cadastro-4.webp" data-image data-title="Sinônimo de busca" data-group="classificacoes"><img src="img/cadastro-4.webp" alt="Formulário de cadastro de sinônimo de busca" loading="lazy"><span class="gallery-label"><span>Sinônimo de busca</span><span>Ampliar</span></span></a></figure></div>
+</section>
+<section id="materiais" tabindex="-1">
 <h2>Publicar e manter o acervo</h2>
 <ol>
 <li>Em <strong>Biblioteca → Novo material</strong>, preencha o título e o tipo, como book, imagem 3D, card, vídeo ou logo.</li>
 <li>Associe a marca e o empreendimento corretos. Confira o público autorizado e use títulos e nomes de arquivos que indiquem o conteúdo.</li>
 <li>Adicione os arquivos e organize as variações quando a peça tiver versões para usos diferentes, como Feed, Story ou formatos de uma logo. Aguarde o envio e confira a prévia e o download.</li>
-<li>Salve como rascunho enquanto estiver preparando o material. Quando estiver aprovado, publique com uma conta de Marketing ou Administrador.</li>
+<li>Para revisar antes de publicar, desmarque <strong>Publicar após o envio</strong> e salve como rascunho. Quando estiver aprovado, publique com uma conta de Marketing ou Administrador.</li>
 </ol>
-<figure><a href="img/novo-material.png"><img src="img/novo-material.png" width="1440" height="1000" alt="Editor de novo material com campos de classificação e envio"></a><figcaption>Editor de material em ambiente de demonstração.</figcaption></figure>
+<figure><a class="frame" href="img/novo-material.png" data-image data-title="Editor de material com arquivos, variações e públicos" data-group="materiais"><img src="img/novo-material.png" alt="Editor de material com arquivos, variações e públicos" loading="lazy" decoding="async"><span class="gallery-label"><span>Editor de material com arquivos, variações e públicos</span><span aria-hidden="true">Ampliar</span></span></a></figure>
 <ul>
 <li><strong>Substituir um book ou card.</strong> Abra o material existente, crie uma nova versão e confira os arquivos copiados para o rascunho. Substitua os desatualizados antes de publicar. A versão anterior fica no histórico.</li>
 <li><strong>Retirar uma peça vencida.</strong> Use o arquivamento para retirá-la da circulação e permitir restauração. Arquivar ou excluir um registro do catálogo pode deixar seus arquivos no armazenamento.</li>
@@ -110,18 +161,33 @@ th{width:24%;font-weight:600;background:var(--panel);color:var(--ink)}
 </ul>
 </section>
 
-<section id="armazenamento">
+
+<section id="distribuicao" tabindex="-1">
+<h2>Coleções, downloads e links</h2>
+<h3>Criar uma coleção</h3>
+<ol><li>Em <strong>Coleções</strong>, clique em <strong>Nova coleção</strong>. Também é possível começar pela seleção de materiais na biblioteca.</li><li>Dê um nome ao conjunto, revise os materiais incluídos e clique em <strong>Salvar coleção</strong>.</li><li>Para alterar a seleção depois, abra a coleção e use a opção de edição.</li></ol>
+<figure><a class="frame" href="img/colecao.webp" data-image data-title="Formulário de nova coleção"><img src="img/colecao.webp" alt="Formulário de nova coleção" loading="lazy" decoding="async"><span class="gallery-label"><span>Formulário de nova coleção</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<h3>Baixar ou compartilhar arquivos</h3>
+<ol><li>Para baixar em lote, selecione os materiais e abra a preparação de download. Revise variações, formatos e tamanhos antes de gerar o ZIP.</li><li>Para compartilhar arquivos elegíveis, abra o material publicado e selecione os arquivos. Use <strong>Compartilhar os arquivos selecionados</strong>, defina a validade e gere o endereço.</li><li>Para encerrar um link de arquivo, abra <strong>Compartilhamentos</strong>. Para conceder acesso a um empreendimento inteiro, use <strong>Usuários e acessos</strong>.</li></ol>
+</section>
+<section id="solicitacoes" tabindex="-1">
+<h2>Atender solicitações</h2>
+<ol><li>Em <strong>Solicitações</strong>, use <strong>Nova solicitação</strong> para registrar um material que falta ou uma correção. Descreva a necessidade e identifique o empreendimento ou material relacionado quando houver.</li><li>A equipe acompanha o pedido pelo status e pelos comentários na própria solicitação.</li><li>Quando o arquivo estiver disponível, vincule o material entregue ao pedido e atualize o status.</li></ol>
+<figure><a class="frame" href="img/solicitacao.webp" data-image data-title="Formulário de nova solicitação"><img src="img/solicitacao.webp" alt="Formulário de nova solicitação" loading="lazy" decoding="async"><span class="gallery-label"><span>Formulário de nova solicitação</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+</section>
+<section id="armazenamento" tabindex="-1">
 <h2>Medir armazenamento</h2>
 <ol>
 <li>Entre como administrador e abra <strong>Operação e registros</strong>.</li>
 <li>Clique em <strong>Atualizar registros</strong>. No cartão <strong>Armazenamento · Cloudflare R2</strong>, confira GB usados, número de objetos e horário da medição.</li>
 <li>Registre o valor antes e depois de grandes envios se precisar medir o impacto. Confira também os envios em andamento e as falhas logo abaixo do cartão.</li>
 </ol>
-<figure><a href="img/armazenamento.png"><img src="img/armazenamento.png" alt="Medidor real da produção com aproximadamente 2,97 GB e 1.179 objetos"></a><figcaption>Exemplo de leitura em 9 de dezembro de 2026. Atualize os registros na Central para ver os números de hoje.</figcaption></figure>
+<figure><a class="frame" href="img/armazenamento.png" data-image data-title="Medidor do R2 com leitura de 9 de dezembro de 2026" data-group="operacao"><img src="img/armazenamento.png" alt="Medidor do R2 com leitura de 9 de dezembro de 2026" loading="lazy" decoding="async"><span class="gallery-label"><span>Medidor do R2 com leitura de 9 de dezembro de 2026</span><span aria-hidden="true">Ampliar</span></span></a></figure>
+<figure><a class="frame" href="img/operacao.webp" data-image data-title="Tela de operação, processamento e atividades" data-group="operacao"><img src="img/operacao.webp" alt="Tela de operação, processamento e atividades" loading="lazy" decoding="async"><span class="gallery-label"><span>Tela de operação, processamento e atividades</span><span aria-hidden="true">Ampliar</span></span></a></figure>
 <p>O número inclui objetos do bucket, como originais e prévias. A barra compara a leitura com a referência de 10 GB exibida no painel. Para conferir a franquia compartilhada da conta e a cobrança mensal, consulte o painel da Cloudflare pelo link do cartão.</p>
 </section>
 
-<section id="rotina">
+<section id="rotina" tabindex="-1">
 <h2>Resolver problemas</h2>
 <ul>
 <li><strong>Corretor não encontra um arquivo.</strong> Confira se o onboarding foi concluído, se a conta está ativa, se recebeu o empreendimento e se a versão está publicada para o perfil correto. Confira também se a variação está restrita.</li>
@@ -133,6 +199,11 @@ th{width:24%;font-weight:600;background:var(--panel);color:var(--ink)}
 </section>
 </main>
 </div>
+<dialog id="viewer" aria-labelledby="viewer-title">
+<div class="viewer-bar"><h2 id="viewer-title">Visualizar print</h2><form method="dialog"><button class="gallery-control" autofocus>Fechar</button></form></div>
+<div class="viewer-image"><img id="viewer-picture" alt=""></div>
+<div class="viewer-controls" hidden><button type="button" class="gallery-control" id="viewer-previous">Anterior</button><span id="viewer-count" aria-live="polite"></span><button type="button" class="gallery-control" id="viewer-next">Próximo</button></div>
+</dialog>
 </body>
 </html>
 
