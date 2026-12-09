@@ -9,7 +9,26 @@ html { scroll-behavior: auto; }
 .masthead { color: white; background: var(--pedra-dark); border-color: #ffffff26; }
 .masthead span, .masthead a { color: #fff; }
 .masthead a { display: inline-flex; align-items: center; min-height: 44px; }
-.hero { background: var(--pedra-blue); color: white; border-bottom: 4px solid var(--pedra-gold); }
+.identity { display: flex; align-items: center; gap: 1rem; }
+.identity img { width: 86px; height: auto; border: 0; border-radius: 0; }
+.identity span { border-left: 1px solid #ffffff40; padding-left: 1rem; }
+.hero {
+  background-color: var(--pedra-blue);
+  background-image: linear-gradient(90deg, #002739 0%, #002739f6 29%, #002739b8 60%, #00273968 100%), url("img/escritorio-pedra.webp");
+  background-size: cover;
+  background-position: center, center 36%;
+  color: white;
+  border-bottom: 4px solid var(--pedra-gold);
+}
+@media (max-width: 620px) {
+  .masthead .masthead-inner { align-items: center; }
+  .identity img { width: 76px; }
+  .identity span { display: none; }
+  .hero {
+    background-image: linear-gradient(90deg, #002739f5, #002739ae), url("img/escritorio-pedra.webp");
+    background-position: center, 55% 38%;
+  }
+}
 .hero-copy {
   max-width: 80rem;
   margin: auto;
@@ -68,4 +87,4 @@ html:has(dialog[open]) { overflow: hidden; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; }
   .frame:hover img, .gallery-control:not(:disabled):hover { transform: none; }
 }
-@media print { .masthead,.hero { background: white; color: var(--ink); } .hero h1,.hero p,.masthead span,.masthead a { color: var(--ink); } .hero-copy { padding: 1rem 0; } dialog,.skip-link { display: none; } }
+@media print { .identity img { display: none; } .identity span { display: inline; border: 0; padding: 0; } .masthead,.hero { background: white; color: var(--ink); } .hero h1,.hero p,.masthead span,.masthead a { color: var(--ink); } .hero-copy { padding: 1rem 0; } dialog,.skip-link { display: none; } }
