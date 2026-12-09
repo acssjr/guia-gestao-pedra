@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de gestão | Central Marketing Pedra</title>
+<meta name='robots' content='noindex, nofollow'>
+<style>
+@font-face{font-family:Saans;src:url("https://mktpedraconstrutora.vercel.app/fonts/Saans-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Saans;src:url("https://mktpedraconstrutora.vercel.app/fonts/Saans-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Saans;src:url("https://mktpedraconstrutora.vercel.app/fonts/Saans-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light;--ink:#002739;--text:#243945;--muted:#50626c;--line:#d9e0e4;--panel:#f4f6f7;--gold:#a97521}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--text);font:1rem/1.65 Saans,system-ui,sans-serif}
+a{color:var(--ink);text-underline-offset:.2em}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.masthead{border-bottom:1px solid var(--line)}
+.masthead div{max-width:80rem;margin:auto;padding:1rem clamp(1rem,4vw,3rem);display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.masthead span{font-weight:700;color:var(--ink)}
+.masthead a{font-size:.9rem;font-weight:600}
+.layout{max-width:80rem;margin:auto;padding:clamp(1.5rem,4vw,3rem) clamp(1rem,4vw,3rem) 4rem;display:grid;grid-template-columns:13rem minmax(0,1fr);gap:clamp(2rem,5vw,5rem)}
+nav{position:sticky;top:1.5rem;align-self:start;border-left:2px solid var(--line);padding-left:1rem;font-size:.92rem}
+nav strong{display:block;color:var(--ink);margin-bottom:.4rem}
+nav a{display:block;padding:.25rem 0;color:var(--muted);text-decoration:none}
+nav a:hover{text-decoration:underline;color:var(--ink)}
+.intro{padding:0 0 1.6rem}
+h1,h2{color:var(--ink);line-height:1.1;letter-spacing:-.035em}
+h1{font-size:clamp(2.25rem,5vw,4rem);margin:0 0 .65rem}
+h2{font-size:clamp(1.6rem,3vw,2.15rem);margin:0 0 .9rem}
+.intro p{color:var(--muted);margin:0}
+section{border-top:1px solid var(--line);padding:2rem 0;scroll-margin-top:1rem}
+p,ol,ul{max-width:72ch}
+ol,ul{padding-left:1.35rem}
+li{padding-left:.25rem;margin:.45rem 0}
+figure{margin:1.35rem 0}
+figure a{display:block}
+img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.25rem}
+figcaption{font-size:.875rem;margin-top:.5rem;color:var(--muted)}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:.7rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:24%;font-weight:600;background:var(--panel);color:var(--ink)}
+.callout{padding:.8rem 1rem;background:var(--panel);border-left:3px solid var(--gold)}
+@media(max-width:760px){.layout{display:block}.layout nav{position:static;margin-bottom:1.75rem}.masthead div{align-items:baseline}.masthead span{line-height:1.2}th,td{padding:.55rem}}
+@media print{.layout{display:block;padding:0}.masthead div{padding:.5rem 0}nav{display:none}figure,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="masthead">
+<div><span>Central Marketing Pedra</span><a href="https://mktpedraconstrutora.vercel.app/administracao">Entrar na administração</a></div>
+</header>
+<div class="layout">
+<nav aria-label="Nesta página">
+<strong>Nesta página</strong>
+<a href="#acessos">Criar e editar contas</a>
+<a href="#corretores">Cadastrar corretores</a>
+<a href="#materiais">Publicar materiais</a>
+<a href="#armazenamento">Medir armazenamento</a>
+<a href="#rotina">Resolver problemas</a>
+</nav>
+<main>
+<header class="intro">
+<h1>Guia de gestão do acervo</h1>
+<p>Cadastro de usuários e corretores, publicação de materiais e acompanhamento do armazenamento.</p>
+</header>
+
+<section id="acessos">
+<h2>Criar e editar contas</h2>
+<p>Em <strong>Usuários e acessos → Pessoas → Criar usuário</strong>, informe o nome de exibição, o usuário e a senha. Em <strong>Perfil e ações</strong>, escolha o papel da pessoa e revise os empreendimentos disponíveis antes de salvar.</p>
+<div class="table"><table>
+<tbody>
+<tr><th scope="row">Administrador</th><td>Gerencia usuários, links de cadastro e todo o acervo. Consulta o medidor R2 em Operação e registros.</td></tr>
+<tr><th scope="row">Marketing</th><td>Gerencia o acervo, revisa e publica materiais e acompanha a operação.</td></tr>
+<tr><th scope="row">Agência</th><td>Envia e edita os próprios materiais conforme o escopo atribuído. A publicação passa pela equipe responsável.</td></tr>
+<tr><th scope="row">Corretor</th><td>Consulta e baixa materiais liberados. Links personalizados podem conceder ações extras nos empreendimentos selecionados.</td></tr>
+</tbody></table></div>
+<figure><a href="img/criar-admin.png"><img src="img/criar-admin.png" width="1440" height="1000" alt="Formulário Criar usuário, com campos de nome, usuário, senha e perfil"></a><figcaption>Cadastro direto em ambiente de demonstração. Abra a imagem para ampliar.</figcaption></figure>
+<p>Para delegar a gestão, escolha <strong>Administrador</strong>, use uma conta por pessoa e entregue a senha por canal privado. Peça à pessoa que valide a entrada e a abertura de <strong>Usuários e acessos</strong> e <strong>Operação e registros</strong>.</p>
+<p>Para ajustar uma conta existente, procure a pessoa e abra <strong>Editar acessos</strong>. Revise perfil e empreendimentos. Para suspender uma conta, desmarque <strong>Acesso ativo</strong> e salve. A suspensão encerra as sessões da conta.</p>
+</section>
+
+<section id="corretores">
+<h2>Cadastrar corretores</h2>
+<ol>
+<li>Em <strong>Usuários e acessos → Links de cadastro</strong>, clique em <strong>Criar link personalizado</strong>.</li>
+<li>Dê um nome fácil de identificar e marque apenas os empreendimentos que o grupo deve acessar. Para o Park Jardins, selecione o empreendimento pelo nome. O link por regional inclui todos os empreendimentos da cidade no momento da conclusão do cadastro.</li>
+<li>Para um corretor que só consulta e baixa, deixe desmarcadas as opções de criar e remover materiais. Gere o link e copie o endereço exibido.</li>
+<li>O corretor abre o link, cria usuário e senha de pelo menos oito caracteres, confere o acesso e informa o nome. Imobiliária é opcional. Depois ele entra na Central com o usuário e a senha que criou.</li>
+</ol>
+<figure><a href="img/link-corretores.png"><img src="img/link-corretores.png" width="1440" height="1000" alt="Formulário de link personalizado com Park Jardins selecionado"></a><figcaption>Exemplo de link personalizado para corretores do Park Jardins.</figcaption></figure>
+<p>O mesmo link pode cadastrar várias pessoas. Quem tiver o endereço ativo pode usá-lo, então envie ao grupo certo. Consulte a validade na lista de links. Desativar o link bloqueia novos cadastros e conclusões pendentes. Para retirar acesso de quem já concluiu, edite a conta em <strong>Pessoas</strong>.</p>
+<p class="callout">Além dos empreendimentos selecionados, a conta tem acesso às marcas institucionais liberadas para corretores.</p>
+</section>
+
+<section id="materiais">
+<h2>Publicar e manter o acervo</h2>
+<ol>
+<li>Em <strong>Biblioteca → Novo material</strong>, preencha o título e o tipo, como book, imagem 3D, card, vídeo ou logo.</li>
+<li>Associe a marca e o empreendimento corretos. Confira o público autorizado e use títulos e nomes de arquivos que indiquem o conteúdo.</li>
+<li>Adicione os arquivos e organize as variações quando a peça tiver versões para usos diferentes, como Feed, Story ou formatos de uma logo. Aguarde o envio e confira a prévia e o download.</li>
+<li>Salve como rascunho enquanto estiver preparando o material. Quando estiver aprovado, publique com uma conta de Marketing ou Administrador.</li>
+</ol>
+<figure><a href="img/novo-material.png"><img src="img/novo-material.png" width="1440" height="1000" alt="Editor de novo material com campos de classificação e envio"></a><figcaption>Editor de material em ambiente de demonstração.</figcaption></figure>
+<ul>
+<li><strong>Substituir um book ou card.</strong> Abra o material existente, crie uma nova versão e confira os arquivos copiados para o rascunho. Substitua os desatualizados antes de publicar. A versão anterior fica no histórico.</li>
+<li><strong>Retirar uma peça vencida.</strong> Use o arquivamento para retirá-la da circulação e permitir restauração. Arquivar ou excluir um registro do catálogo pode deixar seus arquivos no armazenamento.</li>
+<li><strong>Organizar a consulta.</strong> Use <strong>Empreendimentos</strong> para navegar por projeto, <strong>Biblioteca</strong> para combinar busca e filtros e <strong>Logos e Marcas</strong> para identidades. <strong>Divulgação</strong> agrupa peças por empreendimento e finalidade.</li>
+<li><strong>Agrupar e baixar.</strong> Coleções reúnem materiais para consulta recorrente. Campanhas organizam materiais de uma ação. Para baixar em lote, revise a seleção e os formatos antes de preparar o ZIP.</li>
+<li><strong>Distribuir arquivos.</strong> Para materiais de empreendimento, conceda acesso pela conta. Use <strong>Compartilhamentos</strong> para revisar e encerrar links de arquivos elegíveis.</li>
+</ul>
+</section>
+
+<section id="armazenamento">
+<h2>Medir armazenamento</h2>
+<ol>
+<li>Entre como administrador e abra <strong>Operação e registros</strong>.</li>
+<li>Clique em <strong>Atualizar registros</strong>. No cartão <strong>Armazenamento · Cloudflare R2</strong>, confira GB usados, número de objetos e horário da medição.</li>
+<li>Registre o valor antes e depois de grandes envios se precisar medir o impacto. Confira também os envios em andamento e as falhas logo abaixo do cartão.</li>
+</ol>
+<figure><a href="img/armazenamento.png"><img src="img/armazenamento.png" alt="Medidor real da produção com aproximadamente 2,97 GB e 1.179 objetos"></a><figcaption>Exemplo de leitura em 9 de dezembro de 2026. Atualize os registros na Central para ver os números de hoje.</figcaption></figure>
+<p>O número inclui objetos do bucket, como originais e prévias. A barra compara a leitura com a referência de 10 GB exibida no painel. Para conferir a franquia compartilhada da conta e a cobrança mensal, consulte o painel da Cloudflare pelo link do cartão.</p>
+</section>
+
+<section id="rotina">
+<h2>Resolver problemas</h2>
+<ul>
+<li><strong>Corretor não encontra um arquivo.</strong> Confira se o onboarding foi concluído, se a conta está ativa, se recebeu o empreendimento e se a versão está publicada para o perfil correto. Confira também se a variação está restrita.</li>
+<li><strong>O link de cadastro falhou.</strong> Verifique se está ativo e se o endereço foi copiado por inteiro. Quem já tem conta pode voltar pela tela de login.</li>
+<li><strong>O envio travou ou a prévia não apareceu.</strong> Abra <strong>Operação e registros</strong>, atualize a consulta e confira o erro do arquivo. Volte ao editor do material para tentar novamente quando a opção estiver disponível.</li>
+<li><strong>Uma ação precisa ser rastreada.</strong> Consulte os registros recentes da operação para localizar alterações de materiais e de contas.</li>
+<li><strong>Na troca de responsável.</strong> Confirme o login da nova pessoa e revise contas ativas, links de corretores e materiais que precisam ser substituídos ou arquivados. A conta da Central dá acesso à gestão interna. Os acessos de infraestrutura são gerenciados separadamente na Vercel, no Neon e na Cloudflare.</li>
+</ul>
+</section>
+</main>
+</div>
+</body>
+</html>
+
